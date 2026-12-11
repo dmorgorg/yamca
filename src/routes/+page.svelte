@@ -39,7 +39,7 @@
 				<div class="photo-link">
 					<!-- <div class="w-50"> -->
 					<enhanced:img src={homeBirdList} alt="partial bird list" />
-					My Bird-(Photos) List
+					My Bird(-Photos) List
 					<!-- </div> -->
 				</div>
 			</a>

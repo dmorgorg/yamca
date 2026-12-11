@@ -1,4 +1,6 @@
 <script>
+	// @ts-nocheck
+
 	import { blur } from 'svelte/transition';
 	let { duration, slides } = $props();
 	let currentSlide = $state(0);
@@ -20,6 +22,7 @@
 		currentSlide = i;
 		timer();
 	};
+
 	let interval;
 	const timer = () => {
 		clearInterval(interval);

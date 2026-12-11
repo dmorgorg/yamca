@@ -3,7 +3,7 @@
 	import Spacer from '#lib/components/Spacer.svelte';
 	import '#lib/styling/app.scss';
 
-	let title = 'My Bird (Photo) List';
+	let title = 'My Bird(-Photo) List';
 </script>
 
 <div class="container bird-list">
