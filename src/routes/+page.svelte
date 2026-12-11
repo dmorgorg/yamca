@@ -5,6 +5,8 @@
 	// import homeBird from '#lib/images/birds/2026/07/2026-07-31-182041-PR.jpg?enhanced';
 	// import homeJeannette from '#lib/images/jeannette/1960.jpg?enhanced';
 	// import homeBirdList from '#lib/images/birds/2026/09/2026-09-12-183312-1-PR.jpg?enhanced';
+	import rutaDeLaPlata from '#lib/images/2024SpainAndPortugal/2024-05-11-180051.jpg?enhanced';
+	import warts from '#lib/images/2024SpainAndPortugal/2024-05-16-151818.jpg?enhanced';
 	import '#lib/styling/app.scss';
 </script>
 
@@ -46,13 +48,13 @@
 
 			<a href="/wallArt">
 				<div class="photo-link">
-					<!-- <enhanced:img src={homeBirdList} alt="partial bird list" /> -->
+					<enhanced:img src={warts} alt=" wall art" />
 					Wall Art
 				</div>
 			</a>
 			<a href="/2024SpainAndPortugal">
 				<div class="photo-link">
-					<!-- <enhanced:img src={homeBirdList} alt="partial bird list" /> -->
+					<enhanced:img src={rutaDeLaPlata} alt="partial bird list" />
 					2024 Spain and Portugal
 				</div>
 			</a>
@@ -106,7 +108,7 @@
 		.photo-link {
 			font-family: 'text';
 			text-align: center;
-			width: 25vw;
+			width: 20vw;
 		}
 	}
 
