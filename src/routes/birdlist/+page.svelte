@@ -1,14 +1,14 @@
 <script>
 	import HomeIcon from '#lib/components/HomeIcon.svelte';
 	import Spacer from '#lib/components/Spacer.svelte';
-	import '#lib/styling/app.css';
+	import '#lib/styling/app.scss';
 
 	let title = 'My Bird (Photo) List';
 </script>
 
 <div class="container bird-list">
 	<div class="top-matter">
-		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked="true" />
+		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked={true} />
 		<div class="title">{title}</div>
 		<Spacer fontSize="clamp(10px, 1.75vw, 20px)" />
 	</div>
