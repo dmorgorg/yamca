@@ -1,18 +1,18 @@
 <script>
-	import HomeIcon from '$lib/components/HomeIcon.svelte';
-	import ImageModal from '$lib/components/ImageModal.svelte';
-	import Spacer from '$lib/components/Spacer.svelte';
-	import '$lib/styling/app.css';
+	import HomeIcon from '#lib/components/HomeIcon.svelte';
+	import ImageModal from '#lib/components/ImageModal.svelte';
+	import Spacer from '#lib/components/Spacer.svelte';
+	import '#lib/styling/app.scss';
 
 	let title = 'American Robin';
 	let imageModal = $state();
 
-	import thrush06 from '$lib/images/birds/2026/10/2026-10-14-131101.jpg?enhanced';
-	import thrush07 from '$lib/images/birds/2026/09/2026-09-02-171303-PR.jpg?enhanced';
-	import thrush08 from '$lib/images/birds/2026/07/2026-07-29-181323-PR.jpg?enhanced';
-	import thrush09 from '$lib/images/birds/2026/04/2026-04-06-162401-PR.jpg?enhanced';
-	import thrush10 from '$lib/images/birds/2026/04/2026-04-06-162823-PR.jpg?enhanced';
-	import thrush11 from '$lib/images/birds/2026/04/2026-04-06-163324-PR.jpg?enhanced';
+	import thrush06 from '#lib/images/birds/2026/10/2026-10-14-131101.jpg?enhanced';
+	import thrush07 from '#lib/images/birds/2026/09/2026-09-02-171303-PR.jpg?enhanced';
+	import thrush08 from '#lib/images/birds/2026/07/2026-07-29-181323-PR.jpg?enhanced';
+	import thrush09 from '#lib/images/birds/2026/04/2026-04-06-162401-PR.jpg?enhanced';
+	import thrush10 from '#lib/images/birds/2026/04/2026-04-06-162823-PR.jpg?enhanced';
+	import thrush11 from '#lib/images/birds/2026/04/2026-04-06-163324-PR.jpg?enhanced';
 
 	export const imagesArray = [
 		{
@@ -50,7 +50,7 @@
 
 <div class="container bird-list-species-page">
 	<div class="top-matter">
-		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked="true" />
+		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked={true} />
 		<div class="title">{title}</div>
 		<Spacer fontSize="clamp(10px, 1.75vw, 20px)" />
 	</div>

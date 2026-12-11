@@ -1,21 +1,21 @@
 <script>
-	import HomeIcon from '$lib/components/HomeIcon.svelte';
-	import ImageModal from '$lib/components/ImageModal.svelte';
-	import Spacer from '$lib/components/Spacer.svelte';
-	import '$lib/styling/app.css';
+	import HomeIcon from '#lib/components/HomeIcon.svelte';
+	import ImageModal from '#lib/components/ImageModal.svelte';
+	import Spacer from '#lib/components/Spacer.svelte';
+	import '#lib/styling/app.scss';
 
 	let title = 'Sandhill Crane';
 	let imageModal = $state();
 
-	import p1 from '$lib/images/birds/2026/09/2026-09-01-184805-PR-1.jpg?enhanced';
-	import p2 from '$lib/images/birds/2026/09/2026-09-01-153454-PR.jpg?enhanced';
-	import p3 from '$lib/images/birds/2026/09/2026-09-01-153515-PR.jpg?enhanced';
-	import p4 from '$lib/images/birds/2026/09/2026-09-01-160403-PR.jpg?enhanced';
-	import p5 from '$lib/images/birds/2026/09/2026-09-01-155254-PR.jpg?enhanced';
-	import p6 from '$lib/images/birds/2026/09/2026-09-01-172911-PR.jpg?enhanced';
-	import p7 from '$lib/images/birds/2026/09/2026-09-01-172932-PR.jpg?enhanced';
-	import p8 from '$lib/images/birds/2026/09/2026-09-01-174150-PR.jpg?enhanced';
-	import p9 from '$lib/images/birds/2026/09/2026-09-21-183120.jpg?enhanced';
+	import p1 from '#lib/images/birds/2026/09/2026-09-01-184805-PR-1.jpg?enhanced';
+	import p2 from '#lib/images/birds/2026/09/2026-09-01-153454-PR.jpg?enhanced';
+	import p3 from '#lib/images/birds/2026/09/2026-09-01-153515-PR.jpg?enhanced';
+	import p4 from '#lib/images/birds/2026/09/2026-09-01-160403-PR.jpg?enhanced';
+	import p5 from '#lib/images/birds/2026/09/2026-09-01-155254-PR.jpg?enhanced';
+	import p6 from '#lib/images/birds/2026/09/2026-09-01-172911-PR.jpg?enhanced';
+	import p7 from '#lib/images/birds/2026/09/2026-09-01-172932-PR.jpg?enhanced';
+	import p8 from '#lib/images/birds/2026/09/2026-09-01-174150-PR.jpg?enhanced';
+	import p9 from '#lib/images/birds/2026/09/2026-09-21-183120.jpg?enhanced';
 
 	export const imagesArray = [
 		{
@@ -68,7 +68,7 @@
 
 <div class="container bird-list-species-page">
 	<div class="top-matter">
-		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked="true" />
+		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked={true} />
 		<div class="title">{title}</div>
 		<Spacer fontSize="clamp(10px, 1.75vw, 20px)" />
 	</div>

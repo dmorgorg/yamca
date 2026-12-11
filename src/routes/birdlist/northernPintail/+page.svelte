@@ -1,18 +1,18 @@
 <script>
-	import HomeIcon from '$lib/components/HomeIcon.svelte';
-	import ImageModal from '$lib/components/ImageModal.svelte';
-	import Spacer from '$lib/components/Spacer.svelte';
-	import '$lib/styling/app.css';
+	import HomeIcon from '#lib/components/HomeIcon.svelte';
+	import ImageModal from '#lib/components/ImageModal.svelte';
+	import Spacer from '#lib/components/Spacer.svelte';
+	import '#lib/styling/app.scss';
 
 	let title = 'Northern Pintail';
 	let imageModal = $state();
 
-	import p1 from '$lib/images/birds/2026/10/2026-10-18-163924.jpg?enhanced';
-	import p2 from '$lib/images/birds/2026/10/2026-10-18-163934.jpg?enhanced';
-	import p3 from '$lib/images/birds/2026/10/2026-10-20-150059.jpg?enhanced';
-	import p4 from '$lib/images/birds/2026/10/2026-10-27-145239.jpg?enhanced';
-	import p5 from '$lib/images/birds/2026/10/2026-10-27-145244.jpg?enhanced';
-	import p6 from '$lib/images/birds/2026/11/2026-11-15-143809.jpg?enhanced';
+	import p1 from '#lib/images/birds/2026/10/2026-10-18-163924.jpg?enhanced';
+	import p2 from '#lib/images/birds/2026/10/2026-10-18-163934.jpg?enhanced';
+	import p3 from '#lib/images/birds/2026/10/2026-10-20-150059.jpg?enhanced';
+	import p4 from '#lib/images/birds/2026/10/2026-10-27-145239.jpg?enhanced';
+	import p5 from '#lib/images/birds/2026/10/2026-10-27-145244.jpg?enhanced';
+	import p6 from '#lib/images/birds/2026/11/2026-11-15-143809.jpg?enhanced';
 
 	export const imagesArray = [
 		{
@@ -50,7 +50,7 @@
 
 <div class="container bird-list-species-page">
 	<div class="top-matter">
-		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked="true" />
+		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked={true} />
 		<div class="title">{title}</div>
 		<Spacer fontSize="clamp(10px, 1.75vw, 20px)" />
 	</div>

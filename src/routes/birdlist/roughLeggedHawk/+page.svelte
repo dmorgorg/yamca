@@ -1,14 +1,14 @@
 <script>
-	import HomeIcon from '$lib/components/HomeIcon.svelte';
-	import ImageModal from '$lib/components/ImageModal.svelte';
-	import Spacer from '$lib/components/Spacer.svelte';
-	import '$lib/styling/app.css';
+	import HomeIcon from '#lib/components/HomeIcon.svelte';
+	import ImageModal from '#lib/components/ImageModal.svelte';
+	import Spacer from '#lib/components/Spacer.svelte';
+	import '#lib/styling/app.scss';
 
 	let title = 'Rough-Legged Hawk';
 	let imageModal = $state();
 
-	import p1 from '$lib/images/birds/2026/10/2026-10-28-154632.jpg?enhanced';
-	import p2 from '$lib/images/birds/2026/11/2026-11-04-165841.jpg?enhanced';
+	import p1 from '#lib/images/birds/2026/10/2026-10-28-154632.jpg?enhanced';
+	import p2 from '#lib/images/birds/2026/11/2026-11-04-165841.jpg?enhanced';
 
 	export const imagesArray = [
 		{
@@ -26,7 +26,7 @@
 
 <div class="container bird-list-species-page">
 	<div class="top-matter">
-		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked="true" />
+		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked={true} />
 		<div class="title">{title}</div>
 		<Spacer fontSize="clamp(10px, 1.75vw, 20px)" />
 	</div>

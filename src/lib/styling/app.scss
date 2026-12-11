@@ -92,11 +92,14 @@ body {
 .image-count {
 	.caption {
 		font-family: text;
+		font-size: 80%;
 		font-weight: lighter;
+		line-height: 1.3;
 	}
 	.filename {
 		font-family: 'Courier New', Courier, monospace;
 		font-size: 80%;
+		white-space: nowrap;
 	}
 	.title {
 		font-family: Verdana, Geneva, Tahoma, sans-serif;

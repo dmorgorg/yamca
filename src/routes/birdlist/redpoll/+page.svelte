@@ -1,16 +1,16 @@
 <script>
-	import HomeIcon from '$lib/components/HomeIcon.svelte';
-	import ImageModal from '$lib/components/ImageModal.svelte';
-	import Spacer from '$lib/components/Spacer.svelte';
-	import '$lib/styling/app.css';
+	import HomeIcon from '#lib/components/HomeIcon.svelte';
+	import ImageModal from '#lib/components/ImageModal.svelte';
+	import Spacer from '#lib/components/Spacer.svelte';
+	import '#lib/styling/app.scss';
 
 	let title = '(Common) Redpoll';
 	let imageModal = $state();
 
-	import f01 from '$lib/images/birds/2025/2025-02-09-115712-PR.jpg?enhanced';
-	import f02 from '$lib/images/birds/2025/2025-02-09-115718-PR.jpg?enhanced';
-	import f03 from '$lib/images/birds/2025/2025-02-09-115748-PR.jpg?enhanced';
-	import f04 from '$lib/images/birds/2025/2025-02-09-115811-PR.jpg?enhanced';
+	import f01 from '#lib/images/birds/2025/2025-02-09-115712-PR.jpg?enhanced';
+	import f02 from '#lib/images/birds/2025/2025-02-09-115718-PR.jpg?enhanced';
+	import f03 from '#lib/images/birds/2025/2025-02-09-115748-PR.jpg?enhanced';
+	import f04 from '#lib/images/birds/2025/2025-02-09-115811-PR.jpg?enhanced';
 
 	export const imagesArray = [
 		{
@@ -38,7 +38,7 @@
 
 <div class="container bird-list-species-page">
 	<div class="top-matter">
-		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked="true" />
+		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked={true} />
 		<div class="title">{title}</div>
 		<Spacer fontSize="clamp(10px, 1.75vw, 20px)" />
 	</div>

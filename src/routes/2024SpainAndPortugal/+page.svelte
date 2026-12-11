@@ -42,7 +42,7 @@
 	export const imagesArray = [
 		{
 			image: sp01,
-			caption: 'Somewhere in South-East London (on my way to the train to Portsmouth)',
+			caption: 'Somewhere in South-East London (on my ride to the train to the Portsmouth ferry)',
 			filename: '2024-05-02-125625.jpg'
 		},
 		{

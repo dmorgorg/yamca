@@ -1,24 +1,24 @@
 <script>
-	import HomeIcon from '$lib/components/HomeIcon.svelte';
-	import ImageModal from '$lib/components/ImageModal.svelte';
-	import Spacer from '$lib/components/Spacer.svelte';
-	import '$lib/styling/app.css';
+	import HomeIcon from '#lib/components/HomeIcon.svelte';
+	import ImageModal from '#lib/components/ImageModal.svelte';
+	import Spacer from '#lib/components/Spacer.svelte';
+	import '#lib/styling/app.scss';
 
 	let title = 'Canada Goose';
 	let imageModal = $state();
 
-	import p1 from '$lib/images/birds/2026/09/2026-09-12-145933-PR.jpg?enhanced';
-	import p2 from '$lib/images/birds/2026/09/2026-09-11-153022-1-PR.jpg?enhanced';
-	import p3 from '$lib/images/birds/2026/09/2026-09-12-150223-PR.jpg?enhanced';
-	import p4 from '$lib/images/birds/2026/10/2026-10-09-153541.jpg?enhanced';
-	import p5 from '$lib/images/birds/2026/10/2026-10-09-153931.jpg?enhanced';
-	import p6 from '$lib/images/birds/2026/10/2026-10-10-160230.jpg?enhanced';
-	import p7 from '$lib/images/birds/2026/10/2026-10-10-180242.jpg?enhanced';
-	import p8 from '$lib/images/birds/2026/09/2026-09-13-125221-PR.jpg?enhanced';
-	import p9 from '$lib/images/birds/2026/09/2026-09-13-154613-PR.jpg?enhanced';
-	import p10 from '$lib/images/birds/2026/11/2026-11-06-163459.jpg?enhanced';
-	import p11 from '$lib/images/birds/2026/11/2026-11-06-163226.jpg?enhanced';
-	import p12 from '$lib/images/birds/2026/11/2026-11-07-172005.jpg?enhanced';
+	import p1 from '#lib/images/birds/2026/09/2026-09-12-145933-PR.jpg?enhanced';
+	import p2 from '#lib/images/birds/2026/09/2026-09-11-153022-1-PR.jpg?enhanced';
+	import p3 from '#lib/images/birds/2026/09/2026-09-12-150223-PR.jpg?enhanced';
+	import p4 from '#lib/images/birds/2026/10/2026-10-09-153541.jpg?enhanced';
+	import p5 from '#lib/images/birds/2026/10/2026-10-09-153931.jpg?enhanced';
+	import p6 from '#lib/images/birds/2026/10/2026-10-10-160230.jpg?enhanced';
+	import p7 from '#lib/images/birds/2026/10/2026-10-10-180242.jpg?enhanced';
+	import p8 from '#lib/images/birds/2026/09/2026-09-13-125221-PR.jpg?enhanced';
+	import p9 from '#lib/images/birds/2026/09/2026-09-13-154613-PR.jpg?enhanced';
+	import p10 from '#lib/images/birds/2026/11/2026-11-06-163459.jpg?enhanced';
+	import p11 from '#lib/images/birds/2026/11/2026-11-06-163226.jpg?enhanced';
+	import p12 from '#lib/images/birds/2026/11/2026-11-07-172005.jpg?enhanced';
 
 	export const imagesArray = [
 		{
@@ -86,7 +86,7 @@
 
 <div class="container bird-list-species-page">
 	<div class="top-matter">
-		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked="true" />
+		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked={true} />
 		<div class="title">{title}</div>
 		<Spacer fontSize="clamp(10px, 1.75vw, 20px)" />
 	</div>

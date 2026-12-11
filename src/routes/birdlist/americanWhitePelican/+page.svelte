@@ -1,21 +1,21 @@
 <script>
-	import HomeIcon from '$lib/components/HomeIcon.svelte';
-	import ImageModal from '$lib/components/ImageModal.svelte';
-	import Spacer from '$lib/components/Spacer.svelte';
-	import '$lib/styling/app.css';
+	import HomeIcon from '#lib/components/HomeIcon.svelte';
+	import ImageModal from '#lib/components/ImageModal.svelte';
+	import Spacer from '#lib/components/Spacer.svelte';
+	import '#lib/styling/app.scss';
 
 	let title = 'American White Pelican';
 	let imageModal = $state();
 
-	import p01 from '$lib/images/birds/2026/07/2026-07-13-150619-PR.jpg?enhanced';
-	import p02 from '$lib/images/birds/2026/07/2026-07-13-145801-PR.jpg?enhanced';
-	import p03 from '$lib/images/birds/2026/07/2026-07-29-183053-PR.jpg?enhanced';
-	import p04 from '$lib/images/birds/2026/07/2026-07-29-182931-PR.jpg?enhanced';
-	import p05 from '$lib/images/birds/2026/09/2026-09-20-141732.jpg?enhanced';
-	import p06 from '$lib/images/birds/2026/09/2026-09-20-151225.jpg?enhanced';
-	import p07 from '$lib/images/birds/2026/09/2026-09-20-175307.jpg?enhanced';
-	import p08 from '$lib/images/birds/2026/09/2026-09-20-175339.jpg?enhanced';
-	import p09 from '$lib/images/birds/2026/10/2026-10-06-172834.jpg?enhanced';
+	import p01 from '#lib/images/birds/2026/07/2026-07-13-150619-PR.jpg?enhanced';
+	import p02 from '#lib/images/birds/2026/07/2026-07-13-145801-PR.jpg?enhanced';
+	import p03 from '#lib/images/birds/2026/07/2026-07-29-183053-PR.jpg?enhanced';
+	import p04 from '#lib/images/birds/2026/07/2026-07-29-182931-PR.jpg?enhanced';
+	import p05 from '#lib/images/birds/2026/09/2026-09-20-141732.jpg?enhanced';
+	import p06 from '#lib/images/birds/2026/09/2026-09-20-151225.jpg?enhanced';
+	import p07 from '#lib/images/birds/2026/09/2026-09-20-175307.jpg?enhanced';
+	import p08 from '#lib/images/birds/2026/09/2026-09-20-175339.jpg?enhanced';
+	import p09 from '#lib/images/birds/2026/10/2026-10-06-172834.jpg?enhanced';
 
 	export const imagesArray = [
 		{
@@ -68,7 +68,7 @@
 
 <div class="container bird-list-species-page">
 	<div class="top-matter">
-		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked="true" />
+		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked={true} />
 		<div class="title">{title}</div>
 		<Spacer fontSize="clamp(10px, 1.75vw, 20px)" />
 	</div>

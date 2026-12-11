@@ -89,9 +89,9 @@
 	} */
 
 	.thumbnail {
-		min-width: 400px;
+		min-width: 250px;
 		text-align: center;
-		width: 20%;
+		width: 15%%;
 
 		enhanced\:img {
 			border: 1px solid black;

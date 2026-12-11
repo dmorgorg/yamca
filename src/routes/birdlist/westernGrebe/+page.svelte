@@ -1,18 +1,18 @@
 <script>
-	import HomeIcon from '$lib/components/HomeIcon.svelte';
-	import ImageModal from '$lib/components/ImageModal.svelte';
-	import Spacer from '$lib/components/Spacer.svelte';
-	import '$lib/styling/app.css';
+	import HomeIcon from '#lib/components/HomeIcon.svelte';
+	import ImageModal from '#lib/components/ImageModal.svelte';
+	import Spacer from '#lib/components/Spacer.svelte';
+	import '#lib/styling/app.scss';
 
 	let title = 'Western Grebe';
 	let imageModal = $state();
 
-	import p1 from '$lib/images/birds/2026/10/2026-10-02-160530.jpg?enhanced';
-	import p2 from '$lib/images/birds/2026/10/2026-10-02-160542.jpg?enhanced';
-	import p3 from '$lib/images/birds/2026/10/2026-10-06-183236.jpg?enhanced';
-	import p4 from '$lib/images/birds/2026/10/2026-10-06-182148.jpg?enhanced';
-	import p5 from '$lib/images/birds/2026/10/2026-10-06-184409.jpg?enhanced';
-	import p6 from '$lib/images/birds/2026/10/2026-10-07-181952.jpg?enhanced';
+	import p1 from '#lib/images/birds/2026/10/2026-10-02-160530.jpg?enhanced';
+	import p2 from '#lib/images/birds/2026/10/2026-10-02-160542.jpg?enhanced';
+	import p3 from '#lib/images/birds/2026/10/2026-10-06-183236.jpg?enhanced';
+	import p4 from '#lib/images/birds/2026/10/2026-10-06-182148.jpg?enhanced';
+	import p5 from '#lib/images/birds/2026/10/2026-10-06-184409.jpg?enhanced';
+	import p6 from '#lib/images/birds/2026/10/2026-10-07-181952.jpg?enhanced';
 
 	export const imagesArray = [
 		{
@@ -50,7 +50,7 @@
 
 <div class="container bird-list-species-page">
 	<div class="top-matter">
-		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked="true" />
+		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked={true} />
 		<div class="title">{title}</div>
 		<Spacer fontSize="clamp(10px, 1.75vw, 20px)" />
 	</div>

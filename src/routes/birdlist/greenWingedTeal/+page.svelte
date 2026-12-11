@@ -1,20 +1,20 @@
 <script>
-	import HomeIcon from '$lib/components/HomeIcon.svelte';
-	import ImageModal from '$lib/components/ImageModal.svelte';
-	import Spacer from '$lib/components/Spacer.svelte';
-	import '$lib/styling/app.css';
+	import HomeIcon from '#lib/components/HomeIcon.svelte';
+	import ImageModal from '#lib/components/ImageModal.svelte';
+	import Spacer from '#lib/components/Spacer.svelte';
+	import '#lib/styling/app.scss';
 
 	let title = 'Green-Winged Teal';
 	let imageModal = $state();
 
-	import p1 from '$lib/images/birds/2026/08/2026-08-14-182007-PR.jpg?enhanced';
-	import p2 from '$lib/images/birds/2026/08/2026-08-14-182156-PR.jpg?enhanced';
-	import p3 from '$lib/images/birds/2026/09/2026-09-26-144746.jpg?enhanced';
-	import p4 from '$lib/images/birds/2026/09/2026-09-26-171828.jpg?enhanced';
-	import p5 from '$lib/images/birds/2026/10/2026-10-27-153310.jpg?enhanced';
-	import p6 from '$lib/images/birds/2026/10/2026-10-27-153344.jpg?enhanced';
-	import p7 from '$lib/images/birds/2026/11/2026-11-02-151110.jpg?enhanced';
-	import p8 from '$lib/images/birds/2026/11/2026-11-02-151124.jpg?enhanced';
+	import p1 from '#lib/images/birds/2026/08/2026-08-14-182007-PR.jpg?enhanced';
+	import p2 from '#lib/images/birds/2026/08/2026-08-14-182156-PR.jpg?enhanced';
+	import p3 from '#lib/images/birds/2026/09/2026-09-26-144746.jpg?enhanced';
+	import p4 from '#lib/images/birds/2026/09/2026-09-26-171828.jpg?enhanced';
+	import p5 from '#lib/images/birds/2026/10/2026-10-27-153310.jpg?enhanced';
+	import p6 from '#lib/images/birds/2026/10/2026-10-27-153344.jpg?enhanced';
+	import p7 from '#lib/images/birds/2026/11/2026-11-02-151110.jpg?enhanced';
+	import p8 from '#lib/images/birds/2026/11/2026-11-02-151124.jpg?enhanced';
 
 	export const imagesArray = [
 		{
@@ -62,7 +62,7 @@
 
 <div class="container bird-list-species-page">
 	<div class="top-matter">
-		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked="true" />
+		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked={true} />
 		<div class="title">{title}</div>
 		<Spacer fontSize="clamp(10px, 1.75vw, 20px)" />
 	</div>
