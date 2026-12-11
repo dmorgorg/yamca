@@ -2,7 +2,7 @@
 	import HomeIcon from '#lib/components/HomeIcon.svelte';
 	import ImageModal from '#lib/components/ImageModal.svelte';
 	import Spacer from '#lib/components/Spacer.svelte';
-	import '#lib/styling/app.css';
+	import '#lib/styling/app.scss';
 
 	let title = 'The Ruta de la Plata, southwards';
 	let imageModal = $state();
