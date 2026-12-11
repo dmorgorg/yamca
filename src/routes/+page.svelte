@@ -2,9 +2,9 @@
 	import HomeIcon from '#lib/components/HomeIcon.svelte';
 	import Spacer from '#lib/components/Spacer.svelte';
 	import favicon from '#lib/assets/camera.png';
-	// import homeBird from '#lib/images/birds/2026/07/2026-07-31-182041-PR.jpg?enhanced';
+	import homeBird from '#lib/images/birds/2026/07/2026-07-31-182041-PR.jpg?enhanced';
 	// import homeJeannette from '#lib/images/jeannette/1960.jpg?enhanced';
-	// import homeBirdList from '#lib/images/birds/2026/09/2026-09-12-183312-1-PR.jpg?enhanced';
+	import homeBirdList from '#lib/images/birds/2026/10/2026-10-06-153504.jpg?enhanced';
 	import rutaDeLaPlata from '#lib/images/2024SpainAndPortugal/2024-05-11-180051.jpg?enhanced';
 	import warts from '#lib/images/2024SpainAndPortugal/2024-05-16-151818.jpg?enhanced';
 	import '#lib/styling/app.scss';
@@ -18,14 +18,12 @@
 <div class="container">
 	<header class="top-matter">
 		<HomeIcon fontSize="3vw" />
-		<!-- <div class="bird-type">Birds...</div> -->
-		<!-- <Spacer fontSize="clamp(10px, 1.75vw, 20px)" /> -->
 	</header>
 	<div class="wrapper">
 		<div class="home-page-links-container">
 			<a href="/birds">
 				<div class="photo-link">
-					<!-- <enhanced:img src={homeBird} alt="cedar waxwing" /> -->
+					<enhanced:img src={homeBird} alt="cedar waxwing" />
 					Birds...
 				</div>
 			</a>
@@ -40,8 +38,8 @@
 			<a href="/birdlist">
 				<div class="photo-link">
 					<!-- <div class="w-50"> -->
-					<!-- <enhanced:img src={homeBirdList} alt="partial bird list" /> -->
-					My Bird List
+					<enhanced:img src={homeBirdList} alt="partial bird list" />
+					My Bird-(Photos) List
 					<!-- </div> -->
 				</div>
 			</a>
