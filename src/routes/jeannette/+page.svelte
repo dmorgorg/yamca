@@ -211,44 +211,44 @@
 		// 	caption: 'A Sunday stroll up in Greenwich Park. 1963?, London.'
 		// },
 
-		// {
-		// 	image: jem016,
-		// 	caption: 'Nicolas, David, Chris, Margaret and Frank. 1964, London.'
-		// },
-		// {
-		// 	image: jem017,
-		// 	caption: 'Surviving the summer heat in the back garden. 1964, Greenwich, London.'
-		// },
-		// {
-		// 	image: jem018,
-		// 	caption: 'Nicolas, Jeannette and Frank, in the back garden. 1964, Greenwich, London.'
-		// },
-		// {
-		// 	image: jem019,
-		// 	caption: 'Frank, outside number 82. 1964, Ashburnham Grove, Greenwich, London.'
-		// },
-		// {
-		// 	image: jem024,
-		// 	caption: 'On the ferry from Dover to Ostend. 1964.'
-		// },
-		// {
-		// 	image: jem020,
-		// 	caption:
-		// 		"Chris, Frank, Nicolas and Jeannette, on a summer roadtrip to visit Jeannette's family. <br/>Shirts and ties for travel for the young ones! 1964, somewhere in Germany."
-		// },
-		// {
-		// 	image: jem021,
-		// 	caption: '1964, Berne, Switzerland.'
-		// },
+		{
+			image: jem016,
+			caption: 'Nicolas, David, Chris, Margaret and Frank. 1964, London.'
+		},
+		{
+			image: jem017,
+			caption: 'Surviving the summer heat in the back garden. 1964, Greenwich, London.'
+		},
+		{
+			image: jem018,
+			caption: 'Nicolas, Jeannette and Frank, in the back garden. 1964, Greenwich, London.'
+		},
+		{
+			image: jem019,
+			caption: 'Frank, outside number 82. 1964, Ashburnham Grove, Greenwich, London.'
+		},
+		{
+			image: jem024,
+			caption: 'On the ferry from Dover to Ostend. 1964.'
+		},
+		{
+			image: jem020,
+			caption:
+				"Chris, Frank, Nicolas and Jeannette, on a summer roadtrip to visit Jeannette's family. <br/>Shirts and ties for travel for the young ones! 1964, somewhere in Germany."
+		},
+		{
+			image: jem021,
+			caption: '1964, Berne, Switzerland.'
+		},
 
-		// {
-		// 	image: jem022,
-		// 	caption: '1964, Berne, Switzerland.'
-		// },
-		// {
-		// 	image: jem023,
-		// 	caption: "Jeannette's parents, Jeannette, Chris, Nicolas and David. 1964, Berne, Switzerland"
-		// },
+		{
+			image: jem022,
+			caption: '1964, Berne, Switzerland.'
+		},
+		{
+			image: jem023,
+			caption: "Jeannette's parents, Jeannette, Chris, Nicolas and David. 1964, Berne, Switzerland"
+		},
 		// {
 		// 	image: jem025,
 		// 	caption: '1964, Berne, Switzerland'
