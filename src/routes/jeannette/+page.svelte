@@ -249,10 +249,10 @@
 			image: jem023,
 			caption: "Jeannette's parents, Jeannette, Chris, Nicolas and David. 1964, Berne, Switzerland"
 		},
-		// {
-		// 	image: jem025,
-		// 	caption: '1964, Berne, Switzerland'
-		// },
+		{
+			image: jem025,
+			caption: '1964, Berne, Switzerland'
+		},
 		// {
 		// 	image: jem026,
 		// 	caption:
